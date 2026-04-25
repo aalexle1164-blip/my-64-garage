@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global 1:64 Diecast Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="logo">DIECAST<span>64</span></div>
+            <div class="search-group">
+                <input type="text" id="searchInput" placeholder="搜索全球发售情报...">
+                <button id="themeBtn" class="icon-btn">🌓</button>
+            </div>
+        </div>
+        <nav id="brandFilter"></nav>
+    </header>
+
+    <main id="app">
+        <div class="status-bar">
+            <span id="updateTime">数据同步中...</span>
+            <span class="live-indicator">LIVE DATA</span>
+        </div>
+        <div class="model-grid" id="modelGrid">
+            <div class="skeleton"></div>
+        </div>
+    </main>
+
+    <div id="modal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="close-modal">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
